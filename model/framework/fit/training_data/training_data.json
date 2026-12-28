@@ -1,0 +1,63 @@
+{
+  "eos_id": "eos7yti",
+  "slug": "osm-series4",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "ml_task": "classification",
+  "status": "extracted",
+  "caveat": "Ersilia set both cuts (1 and 2.5 uM). The two files hold the same 413 compounds.",
+  "licence_note": "Licence values are copied from the October record and are under review.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "full",
+  "data_match": "exact",
+  "endpoints": [
+    {
+      "name": "ic50_1um_rank",
+      "status": "extracted",
+      "file": "data/ic50_1um_rank.csv",
+      "n_rows": 413,
+      "n_positives": 123,
+      "label_type": "binarised",
+      "label_rule": "1 = IC50 <= 1 uM against P. falciparum, 0 = above",
+      "cut_chosen_by": "ersilia",
+      "n_excluded": 0,
+      "n_dropped": 2,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos7yti/blob/71e50dfb7cbdd20549e89879224261047149904b/model/framework/fit/data/osm_all_bin1.csv",
+      "source_key": "columns st_smiles and bin",
+      "former_name": "ic50_1um",
+      "data_license": "CC-BY-3.0",
+      "data_license_source": "https://openwetware.org/wiki/OpenSourceMalaria",
+      "data_license_basis": "database-terms",
+      "evidence": "fit/README.md: bin = 1 if IC50 <= 1 uM or <= 2.5 uM; final models trained on all 413 compounds (fit log)",
+      "note": "Series 4; the 1 uM binarisation of the same compounds as osm_bin25. Two compounds with a boron cage were left out (OSM-S-418 and OSM-S-564); both would be 1. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and Morgan."
+    },
+    {
+      "name": "ic50_2point5um_rank",
+      "status": "extracted",
+      "file": "data/ic50_2point5um_rank.csv",
+      "n_rows": 413,
+      "n_positives": 175,
+      "label_type": "binarised",
+      "label_rule": "1 = IC50 <= 2.5 uM against P. falciparum, 0 = above",
+      "cut_chosen_by": "ersilia",
+      "n_excluded": 0,
+      "n_dropped": 2,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos7yti/blob/71e50dfb7cbdd20549e89879224261047149904b/model/framework/fit/data/osm_all_bin25.csv",
+      "source_key": "columns st_smiles and bin",
+      "former_name": "ic50_2point5um",
+      "data_license": "CC-BY-3.0",
+      "data_license_source": "https://openwetware.org/wiki/OpenSourceMalaria",
+      "data_license_basis": "database-terms",
+      "evidence": "fit/README.md: bin = 1 if IC50 <= 1 uM or <= 2.5 uM; final models trained on all 413 compounds (fit log)",
+      "note": "Series 4; 2.5 uM binarisation. Two compounds with a boron cage were left out (OSM-S-418 and OSM-S-564); both would be 1. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and Morgan."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
