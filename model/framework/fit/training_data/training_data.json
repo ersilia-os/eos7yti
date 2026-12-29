@@ -31,7 +31,8 @@
       "data_license_source": "https://openwetware.org/wiki/OpenSourceMalaria",
       "data_license_basis": "database-terms",
       "evidence": "fit/README.md: bin = 1 if IC50 <= 1 uM or <= 2.5 uM; final models trained on all 413 compounds (fit log)",
-      "note": "Series 4; the 1 uM binarisation of the same compounds as osm_bin25. Two compounds with a boron cage were left out (OSM-S-418 and OSM-S-564); both would be 1. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and Morgan."
+      "note": "Series 4; the 1 uM binarisation of the same compounds as osm_bin25. Two compounds with a boron cage were left out (OSM-S-418 and OSM-S-564); both would be 1. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and Morgan. The 413 rows are 398 different structures; one of them has both labels.",
+      "confidence": "high"
     },
     {
       "name": "ic50_2point5um_rank",
@@ -52,7 +53,8 @@
       "data_license_source": "https://openwetware.org/wiki/OpenSourceMalaria",
       "data_license_basis": "database-terms",
       "evidence": "fit/README.md: bin = 1 if IC50 <= 1 uM or <= 2.5 uM; final models trained on all 413 compounds (fit log)",
-      "note": "Series 4; 2.5 uM binarisation. Two compounds with a boron cage were left out (OSM-S-418 and OSM-S-564); both would be 1. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and Morgan."
+      "note": "Series 4; 2.5 uM binarisation. Two compounds with a boron cage were left out (OSM-S-418 and OSM-S-564); both would be 1. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and Morgan. The 413 rows are 398 different structures; two of them have both labels.",
+      "confidence": "high"
     }
   ],
   "migration": {
